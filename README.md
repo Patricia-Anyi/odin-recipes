@@ -1,1 +1,2 @@
-# odin-recipes
+This is an Odin Project recipe, and it is a great way to practice the skills I've learned. 
+I intend to master my html and Git skills with this project. I am hopeful that by the end of this project, I will feel much more confident in my abilities.# odin-recipes
